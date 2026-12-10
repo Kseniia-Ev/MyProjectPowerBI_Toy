@@ -1,4 +1,4 @@
-https://app.powerbi.com/groups/me/reports/b69447af-0f92-40a3-a682-f37a5c5efeb6/911ec80b199736a6d15b?experience=power-bi
+https://app.powerbi.com/view?r=eyJrIjoiZWI3YjIzZWYtNGFjOS00YWY2LTg0MDItZDJkYWNhZTU4M2NmIiwidCI6IjhiZTdkZTU3LTE5YTItNDA2OC04YmI1LTVhMzhkODkwNDIxNiJ9
 # PowerBI Toy Company Report
 <img width="907" height="510" alt="image" src="https://github.com/user-attachments/assets/0679a84a-8096-41b3-b95b-9252b8dc5498" />
 <img width="907" height="509" alt="image" src="https://github.com/user-attachments/assets/0061c5d3-bd6d-4954-8666-71dd4fbb47ad" />
